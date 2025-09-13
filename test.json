@@ -1,0 +1,34 @@
+[
+    {
+        "tool": "search_flights",
+        "arguments": {
+            "from": "Barcelona",
+            "to": "Japan",
+            "date": "2026-04-25"
+        }
+    },
+
+
+    {
+        "flights": [
+            {
+                "airline": "Iberia",
+                "price": 520,
+                "time": "08:30"
+            },
+            {
+                "airline": "Vueling",
+                "price": 495,
+                "time": "14:15"
+            }
+        ]
+    }
+
+
+    
+]
+
+
+
+
+
