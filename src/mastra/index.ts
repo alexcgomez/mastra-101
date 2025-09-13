@@ -10,11 +10,6 @@ export const mastra = new Mastra({
   logger: new PinoLogger({
     name: 'Mastra',
     level: 'info',
-    transports: {
-      file: new FileTransport({ 
-        path: ".mastra/logs/application.log" 
-      })
-    },
   }),
   storage: new LibSQLStore({
     url: ":memory:"

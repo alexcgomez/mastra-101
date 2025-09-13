@@ -11,13 +11,9 @@ const searchFlightsTool = createTool({
         to: z.string().describe("Ciudad de destino"),
         date: z.string().describe("Fecha del vuelo en formato YYYY-MM-DD")
     }),
-    execute: async ({ context: { from, to, date }, mastra }) => {
-        const logger = mastra?.getLogger();
+    execute: async ({ context: { from, to, date } }) => {
 
-        logger?.info(`🔍 Iniciando búsqueda de vuelos...`);
-        logger?.info(`📍 Origen: ${from}`);
-        logger?.info(`📍 Destino: ${to}`);
-        logger?.info(`📅 Fecha: ${date}`);
+        console.info(`Looking for flights from ${from} to ${to} on ${date}`);
 
         const mockFlights = {
             flights: [
