@@ -9,7 +9,6 @@ export const travelAgentV3 = new Agent({
     instructions: "Eres un asistente útil que ayuda con la planificación de viajes. Puedes buscar vuelos entre ciudades usando la herramienta search_flights.",
     model: openai("gpt-4o-mini"),
     tools: async () => {
-
         const flightsSearcherMcpClient = new MCPClient({
             id: "flights-searcher-mcp-client",
             servers: {
