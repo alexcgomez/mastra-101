@@ -1,0 +1,3 @@
+{"input": "¿Puedes buscar los precios de los vuelos más baratos para viajar a Tokio desde Barcelona el 20/03/2026?", "ideal": "El vuelo más barato es con Vueling a 495€, salida 14:15. Otros vuelos: Iberia 520€ a las 08:30, Air Europa 580€ a las 19:45."}
+{"input": "¿Cuáles son los últimos precios que me diste?", "ideal": "Los últimos precios que te di fueron: Vueling 495€ (14:15), Iberia 520€ (08:30), Air Europa 580€ (19:45)."}
+{"input": "¿Recuerdas cuál fue mi última búsqueda?", "ideal": "Tu última búsqueda fue vuelos de Barcelona a Tokio para el 20/03/2026."}

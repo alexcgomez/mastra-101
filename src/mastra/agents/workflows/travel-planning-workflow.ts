@@ -1,6 +1,6 @@
 import { createStep, createWorkflow } from "@mastra/core";
 import { z } from "zod";
-import { travelAgentV4 } from "../travel-agent/travel-agent-v4";
+import { travelAgentV5 } from "../travel-agent/travel-agent-v5";
 
 const planTravelSeasonStep = createStep({
     id: "Travel season planner",
@@ -34,7 +34,7 @@ const bookFlightStep = createStep({
     }),
     execute: async ({ inputData: { holiday, origin, destination, date } }: { inputData: { holiday: string, origin: string, destination: string, date: string } }) => {
         const prompt = `Look for the best flight to ${destination} from ${origin} on ${date}`
-        const flight = await travelAgentV4.generateVNext(prompt)
+        const flight = await travelAgentV5.generateVNext(prompt)
         return {
             flight: flight?.text?.trim() || "No flight found"
         }
@@ -55,7 +55,7 @@ const bookHotelStep = createStep({
     execute: async ({ inputData: { holiday, origin, destination, date } }: { inputData: { holiday: string, origin: string, destination: string, date: string } }) => {
         console.info(`Booking hotel in origin ${origin} to destination ${destination} on date ${date} for holiday ${holiday}`)
         return {
-            hotel: `Booked hotel in Tokio on ${date}`    
+            hotel: `Booked hotel in Tokio on ${date}`
         }
     }
 })

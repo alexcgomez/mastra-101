@@ -7,6 +7,7 @@ import { PinoLogger } from "@mastra/loggers";
 import { LibSQLStore } from "@mastra/libsql";
 import { flightsSearcherMcpServer } from "./mcp-servers/flight-searcher-mcp/flights-searcher-mcp-server";
 import { travelWorkflow } from "./agents/workflows/travel-planning-workflow";
+import { travelAgentV5 } from "./agents/travel-agent/travel-agent-v5";
 
 export const mastra = new Mastra({
   workflows: {
@@ -16,7 +17,8 @@ export const mastra = new Mastra({
     travelAgentV1,
     travelAgentV2,
     travelAgentV3,
-    travelAgentV4
+    travelAgentV4,
+    travelAgentV5
   },
   logger: new PinoLogger({
     name: 'Mastra',

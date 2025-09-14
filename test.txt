@@ -2,3 +2,7 @@ Propmpts:
 ¿Puedes buscar los precios de los vuelos más baratos para viajar a Tokio desde Barcelona el 20/03/2026?
 ¿Cuáles són los úíltimos precios que me diste?
 ¿Recuerdas cuál fué mi última búsqueda?
+
+
+Example tool output:
+{"flights":[{"airline":"Iberia","price":520,"time":"08:30"},{"airline":"Vueling","price":495,"time":"14:15"},{"airline":"Air Europa","price":580,"time":"19:45"}]}
